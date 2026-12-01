@@ -1,0 +1,5 @@
+# Sample custom paths for `scalpel url build`
+health
+api/v1/users
+api/v1/search?q=hello world
+admin/status panel

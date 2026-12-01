@@ -1,0 +1,3 @@
+# Sample custom schemes for `scalpel url build`
+http
+https

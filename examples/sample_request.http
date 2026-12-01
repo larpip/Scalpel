@@ -1,0 +1,5 @@
+GET /get?env=dev HTTP/1.1
+Host: httpbin.org
+User-Agent: Scalpel/0.1.0
+Accept: application/json
+X-Debug: true

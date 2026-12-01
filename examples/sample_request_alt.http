@@ -1,0 +1,7 @@
+POST /post HTTP/1.1
+Host: httpbin.org
+User-Agent: Scalpel/0.1.0
+Content-Type: application/json
+Accept: application/json
+
+{"service": "scalpel", "action": "smoke-test"}
